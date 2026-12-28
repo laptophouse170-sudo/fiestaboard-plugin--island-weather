@@ -1,0 +1,17 @@
+{
+  "id": "island_weather",
+  "name": "Island Weather",
+  "version": "1.0.0",
+  "description": "Weather for Tiree, Ness and Kirkwall, one at a time",
+  "author": "Bob",
+  "documentation": "README.md",
+  "category": "weather",
+  "live_data": true,
+  "settings_schema": {
+    "type": "object",
+    "properties": {
+      "seconds_per_island": {"type": "integer", "title": "Seconds per island", "default": 60, "minimum": 30}
+    }
+  },
+  "variables": {"simple": ["line_1", "line_2", "line_3", "island", "condition", "temp", "wind"]}
+}
